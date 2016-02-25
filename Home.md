@@ -16,6 +16,6 @@ Anyway...
 
 ## Basic Setup
 
-* Installation
-* Configuration
-* Commands
+* [Installation](https://github.com/Section214/K9Bot/wiki/Installation)
+* [Configuration](https://github.com/Section214/K9Bot/wiki/Configuration)
+* [Commands](https://github.com/Section214/K9Bot/wiki/Commands)
