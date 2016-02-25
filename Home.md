@@ -1,5 +1,3 @@
-## Welcome to the K9Bot wiki!
-
 We aren't really good at this whole 'user-friendly documentation' thing... But we're going to give it a try, just to make you all happy!
 
 ### About K9
