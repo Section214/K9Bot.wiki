@@ -1,0 +1,1 @@
+<a href="https://nodei.co/npm/k9bot/"><img src="https://nodei.co/npm/k9bot.png?downloads=true&downloadRank=true&stars=true"></a>
