@@ -4,6 +4,10 @@ What's a bot without a few commands? Well... at the moment, K9 only knows a few,
 
 #### Core Commands
 
+##### /connect &lt;invite&gt;
+
+> Tells K9 to join a server.
+
 ##### /join &lt;channel&gt;
 
 > Tells K9 to join a channel.
@@ -23,6 +27,12 @@ What's a bot without a few commands? Well... at the moment, K9 only knows a few,
 > Tells K9 to quit
 
 > **Alias:** /shutdown, /disconnect, /die, /goaway, /bye
+
+##### /nickname &lt;nickname&gt;
+
+> Change K9's nickname
+
+> **Alias:** /nick
 
 ##### /ping
 
