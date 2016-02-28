@@ -30,7 +30,7 @@ What's a bot without a few commands? Well... at the moment, K9 only knows a few,
 
 ##### /nickname &lt;nickname&gt;
 
-> Change K9's nickname
+> Changes K9's nickname
 
 > **Alias:** /nick
 
