@@ -6,11 +6,11 @@ What's a bot without a few commands? Well... at the moment, K9 only knows a few,
 
 ##### /connect &lt;invite&gt;
 
-> Tells K9 to join a server.
+> Tells K9 to join a server
 
 ##### /join &lt;channel&gt;
 
-> Tells K9 to join a channel.
+> Tells K9 to join a channel
 
 ##### /leave
 
