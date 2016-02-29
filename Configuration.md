@@ -10,7 +10,7 @@ This file is the most important piece of setting up K9. It looks like this:
 {
   "email": "The registered email address of the bot",
   "password": "The password for the registered email address",
-  "invite": "The invite URL for the server to connect to",
+  "invite": "The invite URL for the server to connect to on first run",
   "owner_id": "The ID of the bot owner (run \@yourname on Discord to get this)"
 }
 ```
@@ -19,14 +19,12 @@ Should be pretty self explanatory. If it's not, please feel free to let us know.
 
 #### config.json
 
-Not much to see here yet... So far it only has one variable, and that variable is set for you in the first run script. But... more will appear in time. For now, here's the `config.json` file:
+Not much to see here yet... But... more will appear in time. For now, here's the `config.json` file:
 
 ```
 {
-  "trigger": "The key or string used to identify bot commands (we recommend !)"
+  "trigger": "The key or string used to identify bot commands (we recommend !)",
+  "giphy_api_key": "Your Giphy API key. If blank, we'll use the beta API key",
+  "giphy_rating": "Limit Giphy by rating (y, g, pg, pg-13 or r)"
 }
 ```
-
-#### db.json
-
-Just ignore this... it doesn't _do_ anything. Yet.
