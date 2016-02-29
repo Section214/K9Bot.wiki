@@ -2,46 +2,94 @@
 
 What's a bot without a few commands? Well... at the moment, K9 only knows a few, but that will change. Commands supported so far include:
 
-#### Core Commands
+#### Owner Commands
 
-##### /connect &lt;invite&gt;
+##### !connect &lt;invite_url&gt;
 
 > Tells K9 to join a server
 
-##### /join &lt;channel&gt;
+##### !disconnect
 
-> Tells K9 to join a channel
+> Tells K9 to go away :(
 
-##### /leave
+> **Aliases:** !quit, !shutdown, !die, !goaway, !bye
 
-> Tells K9 to leave the currently active channel
+##### !modules
 
-> **Alias:** /part
+> Lists all available modules
 
-##### /afk
+##### !load &lt;module_name&gt;
 
-> Tells K9 to move to the server AFK channel (if one is set)
+> Tells K9 to load a given module
 
-##### /quit
+> **Aliases:** !enable
 
-> Tells K9 to quit
+##### !unload &lt;module_name&gt;
 
-> **Alias:** /shutdown, /disconnect, /die, /goaway, /bye
+> Tells K9 to unload a given module
 
-##### /nickname &lt;nickname&gt;
-
-> Changes K9's nickname
-
-> **Alias:** /nick
-
-##### /ping
-
-> Ping pong... duh
+> **Aliases:** !disable
 
 ***
 
-#### Entertainment
+#### Core Commands
 
-##### /8ball &lt;question&gt;
+##### !join &lt;channel&gt;
+
+> Tells K9 to join a channel
+
+##### !leave
+
+> Tells K9 to leave the currently active channel
+
+> **Aliases:** !part
+
+##### !afk
+
+> Tells K9 to move to the server AFK channel (if one is set)
+
+##### !nickname &lt;nickname&gt;
+
+> Changes K9's nickname
+
+> **Alias:** !nick
+
+##### !ping
+
+> Ping pong... duh
+
+##### !help
+
+> Display bot help
+
+***
+
+#### 8Ball
+
+##### !8ball &lt;question&gt;
 
 > Tells K9 to shake his magic 8-ball and tell you your future
+
+***
+
+#### Giphy
+
+##### !giphy &lt;keyword&gt;
+
+> Gets a random Giphy image for a given keyword
+
+***
+
+#### Weather
+
+##### !weather &lt;location&gt;
+
+> Gets the weather for a given location
+
+***
+
+#### Urban
+
+##### !urban &lt;whatever&gt;
+
+> Gets a definition from Urban Dictionary
